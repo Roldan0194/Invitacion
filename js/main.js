@@ -192,6 +192,14 @@ function renderVestimenta(v) {
         const etiqueta = document.createElement('strong');
         etiqueta.textContent = `${detalle.etiqueta}: `;
         parrafo.append(etiqueta, document.createTextNode(detalle.texto));
+        if (detalle.enlace) {
+            const enlace = document.createElement('a');
+            enlace.href = detalle.enlace.url;
+            enlace.target = '_blank';
+            enlace.rel = 'noopener';
+            enlace.textContent = detalle.enlace.texto;
+            parrafo.append(document.createTextNode(' '), enlace);
+        }
         descripcion.appendChild(parrafo);
     });
 

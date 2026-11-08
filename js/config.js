@@ -6,7 +6,7 @@ const CONFIG = {
     // ---------- Datos principales ----------
     nombres: "Luis D. y Nelly M.",
     fecha: "2027-01-23T14:30:00",          // Fecha y hora de la ceremonia (YYYY-MM-DDTHH:MM:SS). De aquí salen la cuenta regresiva y el calendario.
-    fechaLimiteRSVP: "20 de diciembre de 2026",
+    fechaLimiteRSVP: "15 de diciembre de 2026",
 
     // ---------- Mensaje ----------
     frasePortada: "De todos los caminos que pudimos recorrer, elegimos encontrarnos y hacer de nuestro amor un hogar.",
@@ -70,7 +70,14 @@ const CONFIG = {
         codigo: "FORMAL / ELEGANTE",
         descripcion: "Ponte tu mejor pinta para celebrar con nosotros.",
         detalles: [
-            { etiqueta: "Ellas", texto: "Vestido formal de tarde-noche. Para tu comodidad y debido a las características del lugar, te sugerimos evitar los tacones de puntilla (¡queremos verte en la pista de baile!)." },
+            {
+                etiqueta: "Ellas",
+                texto: "Vestido formal de tarde-noche. Para tu comodidad y debido a las características del lugar, te sugerimos evitar los tacones de puntilla (¡queremos verte en la pista de baile!).",
+                enlace: {
+                    texto: "Haz clic aquí para ver ideas de vestidos.",
+                    url: "https://co.pinterest.com/search/pins/?q=Vestidos%20de%20mujer%20Formal%20elegante%20tarde%20noche&rs=typed"
+                }
+            },
             { etiqueta: "Ellos", texto: "Traje formal o smoking." }
         ],
         imagen: "assets/images/codigo-vestimenta-pareja.png",
@@ -86,7 +93,7 @@ const CONFIG = {
             grupos: [
                 { colores: [
                     { nombre: "Blanco", hex: "#FFFFFF" },
-                    { nombre: "Azul oscuro", hex: "#1F3A5F" },
+                    { nombre: "Blanco hueso / Marfil", hex: "#F8F6F0" },
                     { nombre: "Verde oliva", hex: "#6B8E23" }
                 ] }
             ]
@@ -98,7 +105,7 @@ const CONFIG = {
     regalos: {
         mostrar: true,
         titulo: "Regalos",
-        mensaje: "Para nosotros, el mejor regalo es compartir este día con ustedes; su presencia es lo más importante. Para quienes deseen tener un detalle adicional con nosotros, tendremos una lluvia de sobres.",
+        mensaje: "Para nosotros, el mejor regalo es compartir este día con ustedes; su presencia es lo más importante. Para quienes deseen tener un detalle adicional con nosotros, tendremos lluvia de sobres.",
         opciones: [
             // EJEMPLO de transferencia (cambia "activo" a true y completa los datos)
             { tipo: "cuenta", activo: false,
