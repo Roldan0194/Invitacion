@@ -6,7 +6,7 @@ const CONFIG = {
     // ---------- Datos principales ----------
     nombres: "Luis D. y Nelly M.",
     fecha: "2027-01-23T14:30:00",          // Fecha y hora de la ceremonia (YYYY-MM-DDTHH:MM:SS). De aquí salen la cuenta regresiva y el calendario.
-    fechaLimiteRSVP: "15 de diciembre de 2026",
+    fechaLimiteRSVP: "23 de diciembre de 2026",
 
     // ---------- Mensaje ----------
     frasePortada: "De todos los caminos que pudimos recorrer, elegimos encontrarnos y hacer de nuestro amor un hogar.",
